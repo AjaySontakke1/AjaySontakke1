@@ -42,15 +42,14 @@ A college management system built using Java Spring Boot, React and MySQL.
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ajaysontakke1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaysontakke1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ajaysontakke1&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Stats"/>
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajaysontakke1&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=ajaysontakke1&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com?user=ajaysontakke1&theme=tokyonight&hide_border=true" height="180" alt="GitHub Streak"/>
 </p>
-
----
 
 ### 🤝 Connect With Me
 
